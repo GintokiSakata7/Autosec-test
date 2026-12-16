@@ -8,3 +8,13 @@ export function renderStatusBadge(container, username, statusText) {
   badge.textContent = `${username}: ${statusText}`;
   container.appendChild(badge);
 }
+
+export function renderBioPreview(previewEl, userBioHtml) {
+  // Intentional DOM XSS for multi-language Tree-sitter PR analysis demo
+  previewEl.innerHTML = userBioHtml;
+}
+
+export function evaluateFilterExpression(filterExpr) {
+  // Intentional eval() sink for JS Tree-sitter PR analysis demo
+  return eval(filterExpr);
+}
